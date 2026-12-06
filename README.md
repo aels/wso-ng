@@ -1,5 +1,8 @@
 # wso-ng
 New generation of the famous WSO web shell. With perks included
+
+<img src="https://img.shields.io/badge/exploit.in-community-orange"> <img src="https://img.shields.io/badge/Language-php-blue"> <img src="https://img.shields.io/badge/code_quality-%E2%AD%90%E2%AD%90%E2%AD%90%E2%AD%90%E2%AD%90-green"> <img src="https://img.shields.io/badge/%E2%9D%A4%EF%B8%8F-made_with_love-pink"> <img src="https://hits.sh/github.com/aels/wso-ng.svg" alt="visits">
+
 # default password is "root"
 ![image](https://user-images.githubusercontent.com/1212294/149636180-7af99caf-a6c4-4475-a42d-0bd818cb67b1.png)
 ![image](https://user-images.githubusercontent.com/1212294/149636349-e580a04e-846f-4240-8b94-644d6e9aca5a.png)
